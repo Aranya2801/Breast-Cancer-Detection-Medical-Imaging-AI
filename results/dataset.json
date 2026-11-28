@@ -1,0 +1,8 @@
+{
+  "n": 569,
+  "malignant": 212,
+  "benign": 357,
+  "n_train": 455,
+  "n_test": 114,
+  "pairs_abs_corr_gt_0.9": 21
+}

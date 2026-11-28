@@ -1,0 +1,48 @@
+[
+  {
+    "k": 3,
+    "features": [
+      "texture_worst",
+      "concave points_mean",
+      "radius_worst"
+    ],
+    "cv_auc_mean": 0.9926522187822496,
+    "cv_auc_sd": 0.006245519906909344,
+    "test_auc": 0.992063492063492,
+    "test_auc_lo": 0.9798280423280424,
+    "test_auc_hi": 0.9996693121693121
+  },
+  {
+    "k": 5,
+    "features": [
+      "texture_worst",
+      "concave points_mean",
+      "radius_worst",
+      "concave points_worst",
+      "symmetry_worst"
+    ],
+    "cv_auc_mean": 0.9912693498452012,
+    "cv_auc_sd": 0.0098919732842932,
+    "test_auc": 0.9963624338624338,
+    "test_auc_lo": 0.9887566137566137,
+    "test_auc_hi": 1.0
+  },
+  {
+    "k": 8,
+    "features": [
+      "texture_worst",
+      "concave points_mean",
+      "radius_worst",
+      "concave points_worst",
+      "symmetry_worst",
+      "smoothness_worst",
+      "radius_se",
+      "perimeter_worst"
+    ],
+    "cv_auc_mean": 0.9941589267285863,
+    "cv_auc_sd": 0.0062564919726653305,
+    "test_auc": 0.9973544973544974,
+    "test_auc_lo": 0.9910714285714286,
+    "test_auc_hi": 1.0
+  }
+]

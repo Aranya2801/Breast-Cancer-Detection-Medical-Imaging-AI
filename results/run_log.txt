@@ -1,0 +1,38 @@
+[16:56:32] train 455 (170 malignant) | test 114 (42 malignant)
+[16:56:32] nested CV ...
+[16:56:36]   logreg_l2      done in   4.1s
+[16:56:39]   logreg_l1      done in   2.5s
+[16:56:45]   svm_rbf        done in   5.7s
+[16:56:48]   knn            done in   3.2s
+[16:58:07]   random_forest  done in  79.0s
+[16:58:21]   lightgbm       done in  14.2s
+[16:58:53]   mlp            done in  31.7s
+               auc_mean  auc_sd  brier_mean  brier_sd
+model                                                
+mlp              0.9942  0.0060      0.0200    0.0098
+svm_rbf          0.9944  0.0071      0.0215    0.0086
+logreg_l2        0.9939  0.0063      0.0241    0.0090
+logreg_l1        0.9923  0.0091      0.0251    0.0113
+lightgbm         0.9927  0.0070      0.0288    0.0120
+knn              0.9877  0.0117      0.0343    0.0127
+random_forest    0.9876  0.0079      0.0355    0.0112
+[16:58:53] selected model: mlp
+[16:58:53] threshold for 98% OOF sensitivity: 0.199
+[16:58:53] feature-group ablation ...
+[16:59:07] stability selection ...
+[16:59:08] learning curve ...
+[16:59:13] refitting on full training set, scoring test set ...
+                  auc  auc_lo  auc_hi  ...  spec@0.5  delta_auc_vs_logreg  delong_p
+model                                  ...                                         
+mlp            0.9957  0.9841     1.0  ...    1.0000              -0.0003    0.8246
+svm_rbf        0.9960  0.9854     1.0  ...    1.0000               0.0000    1.0000
+logreg_l2      0.9960  0.9871     1.0  ...    0.9861               0.0000    1.0000
+logreg_l1      0.9964  0.9888     1.0  ...    0.9861               0.0003    0.8327
+lightgbm       0.9977  0.9911     1.0  ...    1.0000               0.0017    0.3022
+knn            0.9954  0.9868     1.0  ...    0.9861              -0.0007    0.8151
+random_forest  0.9944  0.9848     1.0  ...    1.0000              -0.0017    0.6224
+
+[7 rows x 11 columns]
+[16:59:59] conformal prediction ...
+[17:00:09] explanations ...
+[17:00:09] done.

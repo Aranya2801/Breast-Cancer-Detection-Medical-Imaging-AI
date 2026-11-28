@@ -1,0 +1,32 @@
+{
+  "selected_model": "mlp",
+  "selection_metric": "brier",
+  "best_params": {
+    "logreg_l2": {
+      "clf__C": 1
+    },
+    "logreg_l1": {
+      "clf__C": 1
+    },
+    "svm_rbf": {
+      "clf__C": 10,
+      "clf__gamma": 0.01
+    },
+    "knn": {
+      "clf__n_neighbors": 21,
+      "clf__weights": "distance"
+    },
+    "random_forest": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    "lightgbm": {
+      "learning_rate": 0.1,
+      "min_child_samples": 10,
+      "num_leaves": 7
+    },
+    "mlp": {
+      "clf__alpha": 0.1
+    }
+  }
+}
